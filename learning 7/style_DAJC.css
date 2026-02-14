@@ -1,0 +1,81 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /*ponemos el tamaño de los margenes en 0 par ahacer la tarea mas facil*/
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;/*letra de la pagina*/
+    line-height: 1.6;/* es eñ espacio entre lineas*/
+    background-color: #f4f4f4;/*ponemos un fondo claro para que se resalte el contenido*/
+    color: #333;
+}
+.menu {
+    background-color: #2c3e50; /* Un gris oscuro para hacer una division entre le contenudo y el menu*/
+    z-index: 100;/* se le da un valor alto para que se quede por encima de otros elementos de la pagina*/
+}
+
+.menu ul {/* se le da un estilo a la lista del menu*/
+    justify-content: center;
+    gap: 25px;/* se le da un espacio entre los elementos del menu*/
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;/*es edl tiempo que se toma en el casmbio entre mas tarded mas suave se ve pero sin exagerar*/
+}
+
+.menu a:hover {
+    color: #ffd700; /* el color del logotipo de luz dorada cuando ponemos la flecha encima*/
+}
+
+/* se centra el contenido */
+.pagina-principal, .contexto-completo {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 0 0px;
+}
+
+article {
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    border: 1px solid rgba(0,0,0,0.1);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.cuadro-verde-limon { background-color: #d4edda }
+.cuadro-azul-cielo { background-color: #d1ecf1}
+.cuadro-rosa-chicle { background-color: #f8d7da }
+.cuadro-mi-historia { background-color: white }
+form {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {/* estilo para el boton de envio del formulario*/
+    background-color: #2c3e50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {/* estilo para el boton de envio del formulario cuando se pasa el mouse por encima*/
+    background-color: #1a252f;
+}
