@@ -1,0 +1,118 @@
+/* Configuración general */
+body {
+    background-color: #f4f7f6;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* El menú que ya conoces */
+.menu {
+    background-color: #2c3e50 !important;
+}
+
+.menu .nav-link {
+    color: #ffffff !important;
+    font-weight: 500;
+    padding: 10px 15px !important;
+}
+
+.menu .nav-link:hover, .menu .nav-link.active {
+    color: #ffd700 !important; /* Dorado Luz Dorada */
+}
+
+/* Ajustes de los artículos y tarjetas */
+article, section {
+    transition: transform 0.3s ease;
+}
+
+/* Inputs del formulario */
+.form-control:focus {
+    border-color: #2c3e50;
+    box-shadow: 0 0 0 0.25rem rgba(44, 62, 80, 0.15);
+}
+
+/* Colores de tus cuadros (usando !important para ganar a Bootstrap) */
+.cuadro-verde-limon { background-color: #d4edda !important; border: 1px solid #c3e6cb !important; }
+.cuadro-azul-cielo  { background-color: #d1ecf1 !important; border: 1px solid #bee5eb !important; }
+.cuadro-rosa-chicle { background-color: #f8d7da !important; border: 1px solid #f5c6cb !important; }
+
+/* Pie de página o firmas */
+footer {
+    font-size: 0.9rem;
+    color: #666;
+}
+/* Heredamos lo anterior y sumamos esto */
+
+.encabezado-principal {
+    background-color: #2c3e50;
+    color: #ffd700; /* Dorado para el título */
+}
+
+.menu {
+    background-color: #1a252f !important;
+}
+
+.menu .nav-link {
+    color: rgba(255,255,255,0.8) !important;
+    font-size: 1.05rem;
+}
+
+.menu .nav-link.active {
+    color: #ffd700 !important;
+    border-bottom: 2px solid #ffd700;
+}
+
+/* Estilos de la tarjeta del blog */
+.blog-card {
+    line-height: 1.9;
+    text-align: justify;
+}
+
+.italic-quote {
+    font-style: italic;
+    color: #555;
+    margin-top: 20px;
+}
+
+/* El toque humano: sombras que reaccionan */
+.blog-card:hover {
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+    transition: 0.4s;
+}
+/* Configuraciones base */
+body {
+    background-color: #f8f9fa;
+    line-height: 1.8;
+}
+
+/* Estilo del menú (manteniendo tu color oscuro) */
+.menu {
+    background-color: #2c3e50 !important;
+}
+
+.menu .nav-link {
+    color: white !important;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.menu .nav-link:hover {
+    color: #ffd700 !important; /* El dorado característico */
+}
+
+/* Personalización del cuadro de historia */
+.cuadro-mi-historia {
+    border-top: 8px solid #2c3e50;
+}
+
+.lead-text {
+    font-size: 1.1rem;
+    color: #444;
+    text-align: justify;
+}
+
+/* Ajustes para móviles */
+@media (max-width: 768px) {
+    .menu .nav-link {
+        font-size: 0.9rem;
+    }
+}
